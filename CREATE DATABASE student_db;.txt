@@ -1,0 +1,14 @@
+-- 1. Create the database
+CREATE DATABASE IF NOT EXISTS student_db;
+
+-- 2. Use the database
+USE student_db;
+
+-- 3. Create the students table
+CREATE TABLE IF NOT EXISTS students (
+    matric VARCHAR(20) PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    gender VARCHAR(10) NOT NULL,
+    department VARCHAR(50) NOT NULL,
+    cgpa DECIMAL(3,2) NOT NULL
+);

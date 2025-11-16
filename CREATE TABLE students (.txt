@@ -1,0 +1,14 @@
+-- 1. Create the database
+CREATE DATABASE IF NOT EXISTS school;
+
+-- 2. Use the database
+USE school;
+
+-- 3. Create the student table
+CREATE TABLE IF NOT EXISTS student (
+    student_id VARCHAR(20) PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    course VARCHAR(100) NOT NULL,
+    gender VARCHAR(10) NOT NULL
+);
